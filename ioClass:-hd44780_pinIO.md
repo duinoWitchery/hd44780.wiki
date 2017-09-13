@@ -9,7 +9,7 @@ While the header file includes are different and the name of the lcd object cons
 
 However, the hd44780_pinIO i/o class also includes support for 2 additional parameters for optional backlight control.
 
-See the included **HelloWorld** sketch for a minimal example of how to declare the constructor and initialize the LCD.
+See the included **HelloWorld** sketch for a minimal example of how to declare the lcd constructor and initialize the LCD.
 
 ## Examples
 hd44780_pinIO examples can be found here: [File]->Examples->hd44780->ioClass->hd44780_pinIO
