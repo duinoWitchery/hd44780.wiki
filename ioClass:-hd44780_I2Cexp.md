@@ -20,7 +20,7 @@ It is highly recommended to run this sketch to verify that the library is proper
 Read the instructions in the sketch for how to run it and what to expect on the serial monitor.
 
 ### Note
-A relatively small number of vendors have created PCF8574 based backpacks that have a backlight circuit design (they use FETs or incorrectly hooked up their transistor) which does not allow the backlight active level control to be automatically correctly determined by the library, in these cases the lcd backlight will operate backwards.
+A relatively small number of vendors have created PCF8574 based backpacks that have a backlight circuit design (they use FETs or incorrectly hooked up their transistor) which does not allow the backlight active level control to be automatically correctly determined by the library. In these cases the lcd backlight will operate backwards.
 i.e. backlight() will turn the backlight off and noBacklight() will turn the backlight on.
 The lcd will have to be manually configured to operate correctly.
 
