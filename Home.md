@@ -19,13 +19,13 @@ These are intended to allow speed comparisons between various libraries.
 These two examples are available for all hd44780 i/o classes as well as a few other 3rd library LCD libraries.  
 For hd44780 they will be found under each i/o class: 
 ``` 
-[File]->Examples->hd44780->ioClass->{hd44780-io-class-name}->hd44780examples->LCDispeed
+[File]->Examples->hd44780->ioClass->{hd44780-io-class-name}->hd44780examples->LCDiSpeed
 [File]->Examples->hd44780->ioClass->{hd44780-io-class-name}->hd44780examples->LCDlibTest
 ```
    
 For 3rd party libraries they can be found here:  
 ```
-[File]->Examples->hd44780->ioClass->otherLibraries->{3rd-party-lib-name}->hd44780examples->LCDispeed   
+[File]->Examples->hd44780->ioClass->otherLibraries->{3rd-party-lib-name}->hd44780examples->LCDiSpeed   
 [File]->Examples->hd44780->ioClass->otherLibraries->{3rd-party-lib-name}->hd44780examples->LCDlibTest
 ```
 
