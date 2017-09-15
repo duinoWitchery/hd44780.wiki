@@ -12,7 +12,7 @@ For nearly all the PCF8574 based backpacks and the AdaFruit #292 backpack in i2c
 See the included **HelloWorld** sketch for a minimal example of how to declare the lcd constructor and initialize the LCD.
 
 ## Examples
-Using the Arduino IDE, hd44780_I2cexp examples can be found here: [File]->Examples->hd44780->ioClass->hd44780_I2Cexp
+Using the Arduino IDE, hd44780_I2cexp examples can be found here: `[File]->Examples->hd44780->ioClass->hd44780_I2Cexp`
 
 ## Diagnostics
 The hd44780_I2Cexp i/o class includes a diagnostic sketch **I2CexpDiag** which will test the i2c signals and internal RAM of the LCD module to verify that the the library is properly communicating with the LCD module.
