@@ -15,6 +15,9 @@ See the included **HelloWorld** sketch for a minimal example of how to declare t
 Using the Arduino IDE, hd44780_pinIO examples can be found here: `[File]->Examples->hd44780->ioClass->hd44780_pinIO`
 
 ## Technical Information
+Arduino IDE LiquidCrystal page: 
+[https://www.arduino.cc/en/Reference/LiquidCrystal](https://www.arduino.cc/en/Reference/LiquidCrystal)
+
 While not all hd44780 display modules use the same pinout, here is the one that most used:
 pin 1 is the pin closest to the edge of the PCB
 1. - LCD gnd
@@ -25,7 +28,7 @@ pin 1 is the pin closest to the edge of the PCB
 1. - Enable (en)
 1. - Data 0 (db0) --------- Not used in 4 bit mode
 1. - Data 1 (db1) --------- Not used in 4 bit mode
-1. - Data 2 (db2) --------- Not used in 4 bit mode    |
+1. - Data 2 (db2) --------- Not used in 4 bit mode
 1. - Data 3 (db3) --------- Not used in 4 bit mode
 1. - Data 4 (db4)
 1. - Data 5 (db5)
@@ -34,4 +37,4 @@ pin 1 is the pin closest to the edge of the PCB
 1. - Backlight Anode (+5v)
 1. - Backlight Cathode (Gnd)
 
-Datasheet can be found here: [https://www.sparkfun.com/datasheets/LCD/HD44780.pdf](https://www.sparkfun.com/datasheets/LCD/HD44780.pdf)
+hd44780 Datasheet can be found here: [https://www.sparkfun.com/datasheets/LCD/HD44780.pdf](https://www.sparkfun.com/datasheets/LCD/HD44780.pdf)
