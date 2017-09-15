@@ -18,11 +18,12 @@ Two specific examples are **LCDiSpeed** and **LCDlibTest**.
 These are intended to allow speed comparisons between various libraries.  
 These two examples are available for all hd44780 i/o classes as well as a few other 3rd library LCD libraries.  
 For hd44780 they will be found under each i/o class:  
-<nobr>`[File]->Examples->hd44780->ioClass->{hd44780-io-class-name}->hd44780examples->LCDispeed  `</nobr>  
-<nobr>`[File]->Examples->hd44780->ioClass->{hd44780-io-class-name}->hd44780examples->LCDlibTest  `</nobr>    
+`[File]->Examples->hd44780->ioClass->{hd44780-io-class-name}->hd44780examples->LCDispeed`  
+`[File]->Examples->hd44780->ioClass->{hd44780-io-class-name}->hd44780examples->LCDlibTest`
+   
 For 3rd party libraries they can be found here:  
-<nobr>`[File]->Examples->hd44780->ioClass->otherLibraries->{3rd-party-lib-name}->hd44780examples->LCDispeed  `</nobr>  
-<nobr>[File]->Examples->hd44780->ioClass->otherLibraries->{3rd-party-lib-name}->hd44780examples->LCDlibTest</nobr>  
+`[File]->Examples->hd44780->ioClass->otherLibraries->{3rd-party-lib-name}->hd44780examples->LCDispeed`    
+`[File]->Examples->hd44780->ioClass->otherLibraries->{3rd-party-lib-name}->hd44780examples->LCDlibTest`    
 
 Using these examples, it is easy to compare the speed of various libraries and h/w interfaces.
 
