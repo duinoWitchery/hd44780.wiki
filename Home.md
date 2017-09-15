@@ -9,20 +9,20 @@ This is accomplished by supporting the IDE library manager for installation and 
 ## Examples
 Each h/w communication interface has its own C++ i/o class.
 The examples for each i/o class are grouped together in a directory by the name of the i/o class.  
-In the Arduino IDE they can be found here: [File]->Examples->hd44780->ioClass  
+In the Arduino IDE they can be found here: `[File]->Examples->hd44780->ioClass`  
 For example, the examples for the hd44780_I2Cexp i/o class will be found here:    
-[File]->Examples->hd44780->ioClass->hd44780_I2Cexp
+`[File]->Examples->hd44780->ioClass->hd44780_I2Cexp`
 
 hd44780 also includes a few examples that are for special purposes including examples for other LCD libraries.  
 Two specific examples are **LCDiSpeed** and **LCDlibTest**.    
 These are intended to allow speed comparisons between various libraries.  
 These two examples are available for all hd44780 i/o classes as well as a few other 3rd library LCD libraries.  
 For hd44780 they will be found under each i/o class:  
-[File]->Examples->hd44780->ioClass->{hd44780-io-class-name}->hd44780examples->LCDispeed  
-[File]->Examples->hd44780->ioClass->{hd44780-io-class-name}->hd44780examples->LCDlibTest  
+`[File]->Examples->hd44780->ioClass->{hd44780-io-class-name}->hd44780examples->LCDispeed  `
+`[File]->Examples->hd44780->ioClass->{hd44780-io-class-name}->hd44780examples->LCDlibTest  `  
 For 3rd party libraries they can be found here:  
-[File]->Examples->hd44780->ioClass->otherLibraries->{3rd-party-lib-name}/hd44780examples/LCDispeed  
-[File]->Examples->hd44780->ioClass->otherLibraries->{3rd-party-lib-name}/hd44780examples/LCDlibTest
+`[File]->Examples->hd44780->ioClass->otherLibraries->{3rd-party-lib-name}->hd44780examples->LCDispeed  `
+`[File]->Examples->hd44780->ioClass->otherLibraries->{3rd-party-lib-name}->hd44780examples->LCDlibTest`
 
 Using these examples, it is easy to compare the speed of various libraries and h/w interfaces.
 
