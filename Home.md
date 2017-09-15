@@ -22,7 +22,7 @@ For hd44780 they will be found under each i/o class:
 <nobr>`[File]->Examples->hd44780->ioClass->{hd44780-io-class-name}->hd44780examples->LCDlibTest  `</nobr>    
 For 3rd party libraries they can be found here:  
 <nobr>`[File]->Examples->hd44780->ioClass->otherLibraries->{3rd-party-lib-name}->hd44780examples->LCDispeed  `</nobr>  
-<nobr>`[File]->Examples->hd44780->ioClass->otherLibraries->{3rd-party-lib-name}->hd44780examples->LCDlibTest`</nobr>  
+<nobr>[File]->Examples->hd44780->ioClass->otherLibraries->{3rd-party-lib-name}->hd44780examples->LCDlibTest</nobr>  
 
 Using these examples, it is easy to compare the speed of various libraries and h/w interfaces.
 
