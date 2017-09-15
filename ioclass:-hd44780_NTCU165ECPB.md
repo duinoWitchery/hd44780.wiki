@@ -18,7 +18,7 @@ See the included **HelloWorld** sketch for a minimal example of how to declare t
 - ESP8266 does not use naked constants for digital pin numbers 
 
 ## Examples
-Using the Arduino IDE, hd44780_NTCU165ECPB examples can be found here: [File]->Examples->hd44780->ioClass->hd44780_I2Cexp
+Using the Arduino IDE, hd44780_NTCU165ECPB examples can be found here: `[File]->Examples->hd44780->ioClass->hd44780_I2Cexp`
 
 ## Technical Information
 The device uses SPI for communication.  
