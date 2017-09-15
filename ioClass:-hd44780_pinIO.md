@@ -12,7 +12,7 @@ However, the hd44780_pinIO i/o class also includes support for 2 additional para
 See the included **HelloWorld** sketch for a minimal example of how to declare the lcd constructor and initialize the LCD.
 
 ## Examples
-Using the Arduino IDE, hd44780_pinIO examples can be found here: [File]->Examples->hd44780->ioClass->hd44780_pinIO
+Using the Arduino IDE, hd44780_pinIO examples can be found here: `[File]->Examples->hd44780->ioClass->hd44780_pinIO`
 
 ## Technical Information
 While not all hd44780 display modules use the same pinout, here is the one that most used:
