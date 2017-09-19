@@ -27,6 +27,10 @@ The lcd will have to be manually configured to operate correctly.
 The diagnostic sketch is useful for determining if this is the case for the backpack and for the the necessary manual configuration parameters.
 
 ## Technical Information
+While both the PCF8574 and the MCP23008 i/o expanders perform more than adequate to drive a text based LCD,
+from a performance/speed perspective, the PCF8574 will always be a bit faster that the MCP23008 for a given i2c clock speed since the MCP23008 has more i2c overhead to control the output port. That said, the MCP23008 can be clocked faster than the PCF8574 which, if clocked faster than what is supported by the PCF8574, can more than make up for the additional overhead.  
+Newer Wire libraries have a [Wire.setClock(clockspeed)](https://www.arduino.cc/en/Reference/Wire) function that can be called to set the i2c clock to be faster than the default 100kHz rate.
+
 PCF8574 datasheet:  
 * [https://www.aurel32.net/elec/pcf8574.pdf  ](https://www.aurel32.net/elec/pcf8574.pdf)  
 * [http://www.ti.com/lit/ds/symlink/pcf8574.pdf](http://www.ti.com/lit/ds/symlink/pcf8574.pdf) 
@@ -36,3 +40,4 @@ MCP23008 datasheet:
 
 Arduino Board pinouts:
 * [https://github.com/Bouni/Arduino-Pinout](https://github.com/Bouni/Arduino-Pinout)
+* [Teensy Boards](https://www.pjrc.com/teensy/pinout.html)
