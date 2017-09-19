@@ -33,3 +33,6 @@ PCF8574 datasheet:
  
 MCP23008 datasheet:
 * [http://ww1.microchip.com/downloads/en/DeviceDoc/21919e.pdf](http://ww1.microchip.com/downloads/en/DeviceDoc/21919e.pdf)
+
+Arduino Board pinouts:
+* [https://github.com/Bouni/Arduino-Pinout](https://github.com/Bouni/Arduino-Pinout)
