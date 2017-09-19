@@ -7,7 +7,7 @@ A few libraries, like fm's [NewLiquidCrystal](https://bitbucket.org/fmalpartida/
 If the pin mappings are not specified correctly, it will not work.
 The hd44780 library can auto detect everything, the i2c address, the pin mappings, and the backlight control.
 ## Initialization
-For nearly all the PCF8574 based backpacks and the AdaFruit #292 backpack in i2c mode, the library should be able to auto self configure and "just work".
+For nearly all the PCF8574 based backpacks and the [AdaFruit #292 backkpack](https://www.adafruit.com/product/292) in i2c mode, the library should be able to auto self configure and "just work".
 
 See the included **HelloWorld** sketch for a minimal example of how to declare the lcd constructor and initialize the LCD.
 
