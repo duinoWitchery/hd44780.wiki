@@ -10,6 +10,15 @@ While the header file includes used are different and the name of the lcd object
 However, the hd44780_pinIO i/o class also includes support for 2 additional parameters to allow controlling an optional backlight control circuit. Note that the backlight on most LCDs uses more current than an Arduino pin can provide so an Arduino pin cannot be used to directly drive the LCD backlight.
 
 See the included **HelloWorld** sketch for a minimal example of how to declare the lcd constructor and initialize the LCD.
+### Special Note about LCD keypad shields
+Some LCD keypad shields have a broken backlight control circuit. These shields use Arduino pin D10 to control a transistor that switches the backlight on/off. Due to the circuit design if D10 is ever driven high, it creates a short through the backlight circuit transistor which can potentially damage the Arduino.
+See this Arduino forum thread for a detailed discussion about the issue:
+[ Warning to users of some vendors LCD keypad shields](http://forum.arduino.cc/index.php?topic=96747.0)  
+The hd44780_PinIO ioClass contains an example, **LCDKeypadCheck** that will detect whether or not the LCD keypad shield has the h/w issue.
+When using hd44780_PinIO ioClass, there is no need to worry about the LCD keypad backlight issue.  
+The hd44780_PinIO ioclass contains special code to detect this h/w issue and will work around it in s/w.
+If the hd44780_PinIO ioClass detects this issue, it will disable PWM dimming using setBacklight() even if Arduino pin D10 supports it. The code will operate as if the pin does not support PWM. This is to protect the Arduino. 
+setBacklight(), backlight() and noBacklight() can all be used with no worries over h/w damage since the s/w will work around the backlight h/w issue.
 
 ## Examples
 Using the Arduino IDE, hd44780_pinIO examples can be found here: `[File]->Examples->hd44780->ioClass->hd44780_pinIO`
