@@ -15,19 +15,19 @@ For example, the examples for the hd44780_I2Cexp i/o class will be found here:
 
 hd44780 also includes a few examples that are for special purposes including examples for other LCD libraries.  
 One specific example is **LCDiSpeed**.   
-This is intended to allow speed comparisons between various libraries.  
+**LCDiSpeed** is intended to allow speed comparisons between various libraries.  
 This example is available for all hd44780 i/o classes as well as a few other 3rd library LCD libraries.  
-For hd44780 they will be found under each i/o class: 
+For hd44780 included i/o classes it can be found under each i/o class: 
 ``` 
 [File]->Examples->hd44780->ioClass->{hd44780-io-class-name}->hd44780examples->LCDiSpeed
 ```
    
-For 3rd party libraries they can be found here:  
+For 3rd party libraries it can be found here:  
 ```
 [File]->Examples->hd44780->ioClass->otherLibraries->{3rd-party-lib-name}->hd44780examples->LCDiSpeed   
 ```
 
-Using these examples, it is easy to compare the speed of various libraries and h/w interfaces.
+Using this example, it is easy to compare the speed of various libraries and h/w interfaces.
 
 **NOTE:** While all the examples are always available regardless of which h/w you actually have, using an example for an i/o class that is for different h/w will not work.
 It will compile but obviously will not work.
