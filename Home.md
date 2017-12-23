@@ -7,6 +7,23 @@ A major design and functional goal is to not only make the library API compatibl
 This is accomplished by supporting the IDE library manager for installation and auto self configuration whenever possible. Self configuration is accomplished by either using auto detection through h/w probing or by sane defaults. Manual configuration is supported but not always required.
 
 ## Examples
+#### The examples are broken up into various sub directories.
+
+* `hd44780examples`<br>
+Contains special purpose example sketches that are used like templates for the i/o class examples.
+The examples allow using a "wrapper sketch" to define the lcd object
+and lcd geometry which then includes the hd44780 example sketch as an
+alternative to having to edit the actual sketch.
+While these sketches can be modified to work standalone with any LiquidCrystal API compatible library, their primary purpose as shipped in the hd44780 library package, is to act as a template sketch for the i/o class wrapper sketches and are not intended to be used directly.
+See the ioClass specific subdirectories for the examples for each ioClass.
+
+* `ioClass`<br>
+Contains subdirectories for each included hd44780 i/o class containing sketches
+that are specific to the i/o class. They also contain wrapper sketches for the sketches mentioned above.
+
+* `otherLibraries`<br>
+Contains subdirectories for other (non hd44780) libraries that contain wrapper sketches for various hd44780examples sketches.
+This is intended to allow easy benchmarking of other libraries for comparison purposes.
 Each h/w communication interface has its own C++ i/o class.
 The examples for each i/o class are grouped together in a directory by the name of the i/o class.  
 In the Arduino IDE they can be found here: `[File]->Examples->hd44780->ioClass`  
@@ -15,7 +32,8 @@ For example, the examples for the hd44780_I2Cexp i/o class will be found here:
 
 hd44780 also includes a few examples that are for special purposes including examples for other LCD libraries.  
 One specific example is **LCDiSpeed**.   
-**LCDiSpeed** is intended to allow speed comparisons between various libraries.  
+**LCDiSpeed** is intended to allow speed comparisons between various libraries.
+Using this example, it is easy to compare the speed of various libraries and h/w interfaces. 
 This example is available for all hd44780 i/o classes as well as a few other 3rd library LCD libraries.  
 For hd44780 included i/o classes it can be found under each i/o class: 
 ``` 
@@ -26,9 +44,6 @@ For 3rd party libraries it can be found here:
 ```
 [File]->Examples->hd44780->ioClass->otherLibraries->{3rd-party-lib-name}->hd44780examples->LCDiSpeed   
 ```
-
-Using this example, it is easy to compare the speed of various libraries and h/w interfaces.
-
 **NOTE:** While all the examples are always available regardless of which h/w you actually have, using an example for an i/o class that is for different h/w will not work.
 It will compile but obviously will not work.
 
