@@ -19,16 +19,16 @@ See the ioClass specific subdirectories for the examples for each ioClass.
 
 * `ioClass`<br>
 Contains subdirectories for each included hd44780 i/o class containing sketches
-that are specific to the i/o class. They also contain wrapper sketches for the sketches mentioned above.
-
-* `otherLibraries`<br>
-Contains subdirectories for other (non hd44780) libraries that contain wrapper sketches for various hd44780examples sketches.
-This is intended to allow easy benchmarking of other libraries for comparison purposes.
-Each h/w communication interface has its own C++ i/o class.
+that are specific to the i/o class. They also contain wrapper sketches for the sketches mentioned above.  
 The examples for each i/o class are grouped together in a directory by the name of the i/o class.  
 In the Arduino IDE they can be found here: `[File]->Examples->hd44780->ioClass`  
 For example, the examples for the hd44780_I2Cexp i/o class will be found here:    
 `[File]->Examples->hd44780->ioClass->hd44780_I2Cexp`
+
+* `otherLibraries`<br>
+Contains subdirectories for other (non hd44780) libraries that contain wrapper sketches for various hd44780examples sketches.
+This is intended to allow easy benchmarking of other libraries for comparison purposes.
+
 
 hd44780 also includes a few examples that are for special purposes including examples for other LCD libraries.  
 One specific example is **LCDiSpeed**.   
