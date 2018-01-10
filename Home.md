@@ -52,5 +52,7 @@ The hd44780 library contains additional capabilities not available in other libr
 - return status to tell if API functions are not working correctly (usually do to i2c communication issues)
 - ability to enable automatic line wrapping
 - ability to read the display RAM or LCD status
+- automatic detection and s/w work around for LCD keypad shields with bad backlight ciruit
 - ability to configure lcd timing to allow using LCDs that are slower (or faster) than the reference timing.
 - faster than other libraries as Arduino can run in parallel with LCD commands/instructions
+
