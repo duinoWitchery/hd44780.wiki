@@ -50,6 +50,7 @@ It will compile but obviously will not work.
 ## hd44780 expanded capabilities
 The hd44780 library contains additional capabilities not available in other libraries:
 - return status to tell if API functions are not working correctly (usually do to i2c communication issues)
+- self configuration of i2c address and pin mappings for i2c backpacks
 - ability to enable automatic line wrapping
 - ability to read the display RAM or LCD status
 - automatic detection and s/w work around for LCD keypad shields with bad backlight ciruit
