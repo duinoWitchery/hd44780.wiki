@@ -10,7 +10,7 @@ This is accomplished by supporting the IDE library manager for installation and 
 #### The examples are broken up into various sub directories.
 
 * `hd44780examples`<br>
-These are not really example sketches. They are special purpose sketches that are used as include files for the i/o class examples.
+These are not really example sketches. They should not be looked at as examples for how to use the library. They are special purpose sketches that are used as include files for the i/o class examples.
 The examples allow using a "wrapper sketch" to define the lcd object
 and lcd geometry which then includes the hd44780 example sketch as an
 alternative to having to edit the actual sketch.
