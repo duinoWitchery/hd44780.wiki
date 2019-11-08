@@ -10,32 +10,36 @@ This is accomplished by supporting the IDE library manager for installation and 
 #### The examples are broken up into various sub directories.
 
 * `hd44780examples`<br>
-These are not really example sketches. They should not be looked at as examples for how to use the library. They are special purpose sketches that are used as include files for the i/o class examples.
-The examples allow using a "wrapper sketch" to define the lcd object
+These are not example sketches. They should not be looked at as examples for how to use the library. They are special purpose sketches that are used as include files by i/o class special purpose wrapper examples.
+The special purpose sketches allow using a "wrapper sketch" to define the lcd object
 and lcd geometry which then includes the hd44780 example sketch as an
 alternative to having to edit the actual sketch.
-While these sketches can be modified to work standalone with any LiquidCrystal API compatible library, their primary purpose, as shipped in the hd44780 library package, is to act as an include file for the i/o class wrapper sketches and are not intended to be used directly.  
+While these special purpose sketches can be modified to work standalone with any LiquidCrystal API compatible library, their primary purpose, as shipped in the hd44780 library package, is to act as an include file for the i/o class wrapper sketches and are not intended to be used directly.  
 **See the ioClass specific subdirectories for the examples for each ioClass.**
 
 * `ioClass`<br>
 Contains subdirectories for each included hd44780 i/o class containing sketches
-that are specific to the i/o class. They also contain wrapper sketches for the sketches mentioned above.  
+that are specific to the i/o class. They also contain a directory called *hd44780examples* which contains wrapper sketches for the special purpose sketches mentioned above.  
 The examples for each i/o class are grouped together in a directory by the name of the i/o class.  
 In the Arduino IDE they can be found here: `[File]->Examples->hd44780->ioClass`  
-For example, the examples for the hd44780_I2Cexp i/o class will be found here:    
-`[File]->Examples->hd44780->ioClass->hd44780_I2Cexp`
+For example, the examples for the hd44780_I2Cexp i/o class can be found here:    
+`[File]->Examples->hd44780->ioClass->hd44780_I2Cexp` <br>
+The HelloWorld example for the hd44780_I2Cexp i/o class will be found here:
+`[File]->Examples->hd44780->ioClass->hd44780_I2Cexp->HelloWorld` <br>
+The HelloWorld example for the hd44780_pinIO i/o class will be found here:
+`[File]->Examples->hd44780->ioClass->hd44780_pinIO->HelloWorld`
 
 * `otherLibraries`<br>
 Contains subdirectories for other (non hd44780) libraries that contain wrapper sketches for various hd44780examples sketches.
 This is intended to allow easy benchmarking of other libraries for comparison purposes.
 
 
-hd44780 also includes a few examples that are for special purposes including examples for other LCD libraries.  
-One specific example is **LCDiSpeed**.   
+hd44780 also includes sketches that are for special purposes including special purpose sketches for other LCD libraries.  
+One specific specific sketch is **LCDiSpeed**.   
 **LCDiSpeed** is intended to allow speed comparisons between various libraries.
-Using this example, it is easy to compare the speed of various libraries and h/w interfaces. 
-This example is available for all hd44780 i/o classes as well as a few other 3rd library LCD libraries.  
-For hd44780 included i/o classes it can be found under each i/o class: 
+Using this special purpose sketch, it is easy to compare the speed of various libraries and h/w interfaces. 
+This special purpose sketch is available for all hd44780 i/o classes as well as a few other 3rd library LCD libraries.  
+It can be found under a directory called *hd44780examples*:
 ``` 
 [File]->Examples->hd44780->ioClass->{hd44780-io-class-name}->hd44780examples->LCDiSpeed
 ```
