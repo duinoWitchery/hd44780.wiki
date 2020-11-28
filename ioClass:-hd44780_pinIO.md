@@ -47,3 +47,46 @@ pin 1 is the pin closest to the edge of the PCB
 1. - Backlight Cathode (Gnd)
 
 hd44780 Datasheet can be found here: [https://www.sparkfun.com/datasheets/LCD/HD44780.pdf](https://www.sparkfun.com/datasheets/LCD/HD44780.pdf)
+
+***
+
+If you want to control the backlight you need a backlight control circuit.
+LCD keypad shields typically include a backlight control circuit and it is usually wired to Arduino pin #10
+If you are not using an LCD keypad shield and need one, here are couple of examples of backlight control circuits. Both of these use active HIGH backlight control.
+
+The BL input in the circuit diagrams is wired the Arduino pin used for backlight control.
+
+***
+
+```
+(LCD BL anode)----(VCC)
+
+(LCD BL cathode)---------------+
+                               |
+                               C
+                               |
+(BL input)--[ Resistor ]---B-|> (NPN)
+                 1k            |
+                               E
+                               |
+                             (GND)
+```
+NOTE: The Base resistor is needed because the NPN is current fed.  For lower
+      power draw, try a 10k resistor.
+
+***
+
+N-CH Mosfet version: (less power draw and lower part count)
+```
+(LCD BL anode)----(VCC)
+
+(LCD BL cathode)---------------+
+                               |
+                               D
+                               |
+(BL input)----------------G-|-< (2N7000 FET)
+                               |
+                               S
+                               |
+                             (GND)
+```
