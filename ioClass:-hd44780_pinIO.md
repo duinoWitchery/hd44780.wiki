@@ -53,10 +53,11 @@ hd44780 Datasheet can be found here: [https://www.sparkfun.com/datasheets/LCD/HD
 If you want to control the backlight, the hd44780 library provides API functions to control the backlight using an Arduino pin.
 
 In some cases you can wire the Arduino pin directly to the LCD anode. <br>
-Many of the newer 16x2 LCDs can directly be driven by an Arduino pin on the AVR based Arduinos.
+Many of the newer 16x2 LCDs use a low enough current that they can directly be driven by an Arduino pin on the AVR based Arduinos.
 
-**NOTE**:<br> If you do decide to control the backlight directly with an Arduino pin, make sure to verify the amount of current the backlight consumes and make sure it is less than the drive capability of the Arduino you are using.<br>
-i.e. measure the current when directly connected to power and verifying that the current is lower than the maximum a pin can provide **before** you try to control it directly with a pin.
+**NOTE**:<br> If you do decide to control the backlight directly with an Arduino pin without using a backlight control circuit, make sure to verify the amount of current the backlight consumes is less than the drive capability of the Arduino you are using.<br>
+i.e. measure the current when directly connected to power and verifying that the current is lower than the maximum a pin can provide **before** you try to control it directly with a pin.<br>
+For an AVR based Arduino this should definitely be under the max pin current of 40ma but a better target would be under the 20ma-30ma range.
 
 If the LCD is larger than 16x2 or needs more current than your Arduino can drive from a pin, you will need a backlight control circuit.
 LCD keypad shields typically include a backlight control circuit and it is usually wired to Arduino pin #10
