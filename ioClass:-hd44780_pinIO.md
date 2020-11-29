@@ -62,7 +62,7 @@ If the LCD is larger than 16x2 or needs more current than your Arduino can drive
 LCD keypad shields typically include a backlight control circuit and it is usually wired to Arduino pin #10
 If you are not using an LCD keypad shield and need one, here are couple of examples of backlight control circuits. Both of these use active HIGH backlight control.
 
-The BL input in the circuit diagrams is wired the Arduino pin used for backlight control.
+The (BL input) in the circuit diagrams is wired to the Arduino pin used for backlight control.
 
 ***
 
