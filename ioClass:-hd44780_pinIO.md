@@ -59,7 +59,7 @@ Many of the newer 16x2 LCDs use a low enough current that they can directly be d
 i.e. measure the current when directly connected to power and verifying that the current is lower than the maximum a pin can provide **before** you try to control it directly with a pin.<br>
 For an AVR based Arduino this should definitely be under the max pin current of 40ma but a better target would be under the 20ma-30ma range.
 
-If the LCD is larger than 16x2 or needs more current than your Arduino can drive from a pin, you will need a backlight control circuit.
+If the LCD backlight needs more current than your Arduino can drive from a pin, you will need a backlight control circuit.
 LCD keypad shields typically include a backlight control circuit and it is usually wired to Arduino pin #10
 If you are not using an LCD keypad shield and need a backlight control circuit, here are a couple of examples of backlight control circuits.<br>
 Both of these use active HIGH backlight control.
