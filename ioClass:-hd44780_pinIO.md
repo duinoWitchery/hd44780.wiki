@@ -21,7 +21,8 @@ If the hd44780_PinIO ioClass detects this issue, it will disable PWM dimming usi
 setBacklight(), backlight() and noBacklight() can all be used with no worries over h/w damage since the s/w will work around the backlight h/w issue.
 
 ## Examples
-Using the Arduino IDE, hd44780_pinIO examples can be found here: `[File]->Examples->hd44780->ioClass->hd44780_pinIO`
+Using the Arduino IDE, hd44780_pinIO examples can be found here:<br>
+[[File]->Examples->hd44780->ioClass->hd44780_pinIO](https://github.com/duinoWitchery/hd44780/tree/master/examples/ioClass/hd44780_pinIO)
 
 ## Technical Information
 Arduino IDE LiquidCrystal page: 
