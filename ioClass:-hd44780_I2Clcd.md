@@ -27,6 +27,7 @@ Using the Arduino IDE, hd44780_I2Clcd examples can be found here: `[File]->Examp
 
 ## Technical Information
 AIP31068L datasheet:  
+* [https://www.newhavendisplay.com/resources_dataFiles/datasheets/LCDs/AiP31068.pdf](https://www.newhavendisplay.com/resources_dataFiles/datasheets/LCDs/AiP31068.pdf) 
 * [https://seeeddoc.github.io/Grove-LCD_RGB_Backlight/res/JHD1214Y_YG_1.0.pdf](https://seeeddoc.github.io/Grove-LCD_RGB_Backlight/res/JHD1214Y_YG_1.0.pdf)  
  
 
