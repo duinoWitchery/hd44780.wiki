@@ -2,7 +2,7 @@
 The hd44780_I2Clcd i/o class implements all the hd44780 library i/o methods to control an LCD based
 on the Hitachi HD44780 and compatible chipsets which have
 a native I2C interface provided by such chips as:
-- AIP31068L
+- AIP31068/AIP31068L
 - PCF2119x
 - PCF2116.
 
@@ -26,7 +26,7 @@ Using the Arduino IDE, hd44780_I2Clcd examples can be found here: `[File]->Examp
 
 
 ## Technical Information
-AIP31068L datasheet:  
+AIP31068/AIP31068L datasheet:  
 * [https://www.newhavendisplay.com/resources_dataFiles/datasheets/LCDs/AiP31068.pdf](https://www.newhavendisplay.com/resources_dataFiles/datasheets/LCDs/AiP31068.pdf) 
 * [https://seeeddoc.github.io/Grove-LCD_RGB_Backlight/res/JHD1214Y_YG_1.0.pdf](https://seeeddoc.github.io/Grove-LCD_RGB_Backlight/res/JHD1214Y_YG_1.0.pdf)  
  
