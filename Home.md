@@ -6,6 +6,23 @@ The library is designed to allow communication and interfacing with hd44780 LCDs
 A major design and functional goal is to not only make the library API compatible with the IDE bundled LiquidCrystal library across all h/w interfaces, but also make the library Plug-n-Play as much as possible without affecting any other Arduino libraries.
 This is accomplished by supporting the IDE library manager for installation and auto self configuration whenever possible. Self configuration is accomplished by either using auto detection through h/w probing or by sane defaults. Manual configuration is supported but not always required.
 
+## hd44780 i/o classes
+
+* `hd44780_HC1627_I2C` control LCD with native i2c interface (Tsingtek Display HC1627)
+
+* `hd44780_I2Cexp` control LCD using i2c i/o exapander backpack (PCF8574 or MCP23008)
+
+* `hd44780_I2Clcd` control LCD with native i2c interface (AIP31068, PCF2116, PCF2119x, etc...)
+
+* `hd44780_NTCU165ECPB` control Noritake CU165ECBP-T2J LCD display over SPI
+
+* `hd44780_NTCU20025ECPB_pinIO` control Noritake CU20025ECPB using direct Arduino pin connections
+
+* `hd44780_NTCUUserial` control Noritake CU-U Series VFD display in serial mode
+
+* `hd44780_pinIO` control LCD using direct Arduino Pin connections
+
+
 ## Examples
 #### The examples are broken up into various sub directories.
 
