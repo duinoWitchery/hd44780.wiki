@@ -34,8 +34,8 @@ To this:
 #include <hd44780ioClass/hd44780_I2Cexp.h> // i2c expander i/o class header
 hd44780_I2Cexp lcd(0x27,16,2); // declare lcd object at address 0x27 (use i2c address zero to auto locate address)
 ```
-The hd44780_I2Cexp i/o class supports auto location and auto configuration using LiquidCrystal API
-compatible begin()
+The hd44780_I2Cexp i/o class also supports auto location and auto configuration using LiquidCrystal API
+compatible begin() <br>
 To use that, you would use:
 ```
 #include <Wire.h>
