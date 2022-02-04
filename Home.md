@@ -30,8 +30,9 @@ All the examples for each i/o class are readily accessible from the Arduino IDE 
 
 
 ## Examples
-#### The examples are broken up into various sub directories.
-each sub directory will have a menu entry in the Arduino IDE GUI.
+**Because the hd44780 library package is more than a simple library, the examples are not all together in a single location.** <br>
+**The examples are separated and grouped in to areas as follows:**
+<br>**NOTE**: All the example sketches that demonstrate how to use the library are under ioClass
 
 * `Documentation` <br>
 **Start here for information about the library and its examples.** <br>
@@ -43,7 +44,7 @@ The Documentation sketch is a good place to start to get an understanding of the
 
 * `hd44780examples`<br>
 **The sketches under hd44780examples are not hd44780 library example sketches that demonstrate how to use the library.** <br>
-These sketches should not be looked at as examples for how to use the library. They are special purpose sketches that are used as include files by i/o class special purpose wrapper examples.
+Ignore these sketches if looking for examples of how to use the library. These sketches should not be looked at as examples for how to use the library. They are special purpose sketches that are used as include files by i/o class special purpose wrapper examples.
 The special purpose sketches allow using a "wrapper sketch" to define the lcd object
 and lcd geometry which then includes the hd44780 example sketch as an
 alternative to having to edit the actual sketch.
