@@ -1,10 +1,16 @@
 # Overview
-The hd44780 arduino library is more than a simple library to run a specific h/w. It is actually an expandable library package that can communicate with many different types of LCD hardware and interfaces.
-
-The library is designed to allow communication and interfacing with hd44780 LCDs over a variety of h/w interfaces. Each h/w communication interface has its own C++ i/o class.
+The hd44780 Arduino library is more than a simple library to run a specific h/w. It is actually an expandable library package that can communicate with many different types of LCD hardware and interfaces.
 
 A major design and functional goal is to not only make the library API compatible with the IDE bundled LiquidCrystal library across all h/w interfaces, but also make the library Plug-n-Play as much as possible without affecting any other Arduino libraries.
 This is accomplished by supporting the IDE library manager for installation and auto self configuration whenever possible. Self configuration is accomplished by either using auto detection through h/w probing or by sane defaults. Manual configuration is supported but not always required.
+
+The hd44780 library is designed to allow communication and interfacing with hd44780 LCDs over a variety of h/w interfaces.<br>
+Each h/w communication interface has its own C++ i/o class. <br>
+Because the hd4780 library supports multiple h/w interfaces using i/o classes, examples are organized by i/o class.<br>
+i.e. each h/w interface has it own i/o class and each i/o class has its own set of examples.<br>
+All the examples for each i/o class are readily accessible from the Arduino IDE GUI.
+
+
 
 ## hd44780 i/o classes
 
@@ -25,14 +31,24 @@ This is accomplished by supporting the IDE library manager for installation and 
 
 ## Examples
 #### The examples are broken up into various sub directories.
+each sub directory will have a menu entry in the Arduino IDE GUI.
+
+* `Documentation` <br>
+**Start here for information about the library and its examples.** <br>
+The hd44780 library includes a special purpose sketch called `Documentation` to allow accessing the hd44780 library information directly from the Arduino IDE GUI.<br>
+The Documentation sketch can be found here: `[File]->Examples->hd44780->Documentation` <br>
+The Documentation sketch has lots of information about the library and its examples.
+It also includes clickable links for additional information including about the hd44780 library, hd44780 h/w, hd44780 lcd tools, and various Arduino references.
+The Documentation sketch is a good place to start to get an understanding of the hd44780 library and its example structure since the hd44780 library is a bit different than other Arduino libraries, particularly with respect to the examples. 
 
 * `hd44780examples`<br>
-These are not example sketches. They should not be looked at as examples for how to use the library. They are special purpose sketches that are used as include files by i/o class special purpose wrapper examples.
+**The sketches under hd44780examples are not hd44780 library example sketches that demonstrate how to use the library.** <br>
+These sketches should not be looked at as examples for how to use the library. They are special purpose sketches that are used as include files by i/o class special purpose wrapper examples.
 The special purpose sketches allow using a "wrapper sketch" to define the lcd object
 and lcd geometry which then includes the hd44780 example sketch as an
 alternative to having to edit the actual sketch.
 While these special purpose sketches can be modified to work standalone with any LiquidCrystal API compatible library, their primary purpose, as shipped in the hd44780 library package, is to act as an include file for the i/o class wrapper sketches and are not intended to be used directly.  
-**See the ioClass specific subdirectories for the examples for each ioClass.**
+**See the ioClass specific subdirectories for the examples for each ioClass**
 
 * `ioClass`<br>
 Contains subdirectories for each included hd44780 i/o class containing sketches
@@ -49,6 +65,7 @@ The HelloWorld example for the hd44780_pinIO i/o class will be found here:
 * `otherLibraries`<br>
 Contains subdirectories for other (non hd44780) libraries that contain wrapper sketches for various hd44780examples sketches.
 This is intended to allow easy benchmarking of other libraries for comparison purposes.
+These examples should not be looked at as examples of how to use the hd44780 library or the support non hd44780 library.
 
 
 hd44780 also includes sketches that are for special purposes including special purpose sketches for other LCD libraries.  
