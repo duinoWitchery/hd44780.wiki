@@ -2,10 +2,10 @@
 The hd44780_I2Cexp ioClass is used to control LCDs which use i2c i/o expander chips (PCF8574 or MCP23008) on backpacks
 ## Overview
 The goal of the hd44780_I2Cexp i/o class was to create as close to a plug and play experience for LCD backpacks as possible, including the low cost backpacks readily available from places like Ebay.
-With other i2c LCD libraries you must specify the I2C address. Most libraries, including the IDE library manager [LiquidCrystal_I2C](https://github.com/marcoschwartz/LiquidCrystal_I2C) library are also hard coded to work with backpacks that use a specific pin mapping between the PCF8574 and the hd44780 LCD display and if your backpack doesn't use that pin mapping, it won't work.
-A few libraries, like fm's [NewLiquidCrystal](https://bitbucket.org/fmalpartida/new-liquidcrystal/wiki/Home) library allow the sketch to configure the PCF8574 pin mappings and backlight control.
+With other i2c LCD libraries you must specify the I2C address. Most libraries, including the IDE library manager [LiquidCrystal_I2C](https://github.com/marcoschwartz/LiquidCrystal_I2C) library are also hard coded to work with single backpack design that use a specific pin mapping between the PCF8574 and the hd44780 LCD display and if your backpack doesn't use that pin mapping, it won't work.
+A few libraries, like fm's [NewLiquidCrystal](https://github.com/fmalpartida/New-LiquidCrystal#readme) library allow the sketch to configure the PCF8574 pin mappings and backlight control.
 If the pin mappings are not specified correctly, it will not work.
-The hd44780 library can auto detect everything, the i2c address, the pin mappings, and the backlight control.
+<br>The hd44780 library can auto detect everything, the i2c address, the pin mappings, and the backlight control.
 ## Initialization
 For nearly all the PCF8574 based backpacks and the [AdaFruit #292 backkpack](https://www.adafruit.com/product/292) in i2c mode, the library should be able to auto self configure and "just work".
 
