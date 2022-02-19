@@ -11,7 +11,7 @@ will not be possible. API functions that cannot be supported will return appropr
 
 ## Initialization
 The hd44780_NTCU165ECPB can auto self configure provided the device is connected to the Arduino using the SS, SCK, and MOSI pins.
-See the included **HelloWorld** sketch for a minimal example of how to declare the lcd constructor and initialize the LCD.
+See the included **[HelloWorld](https://github.com/duinoWitchery/hd44780/blob/master/examples/ioClass/hd44780_NTCU165ECPB/HelloWorld/HelloWorld.ino)** sketch for a minimal example of how to declare the lcd constructor and initialize the LCD.
 ### **NOTE**
 - Leonardo h/w is "stupid" and does not bring out SS (it only drives an LED)
 - Leonardo does not bring SPI signals to female headers, they are only on 6 pin ISP header.
