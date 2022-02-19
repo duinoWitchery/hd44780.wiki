@@ -12,7 +12,8 @@ For nearly all the PCF8574 based backpacks and the [AdaFruit #292 backkpack](htt
 See the included **[HelloWorld](https://github.com/duinoWitchery/hd44780/blob/master/examples/ioClass/hd44780_I2Cexp/HelloWorld/HelloWorld.ino)** sketch for a minimal example of how to declare the lcd constructor and initialize the LCD.
 
 ## Examples
-Using the Arduino IDE, hd44780_I2cexp examples can be found here: `[File]->Examples->hd44780->ioClass->hd44780_I2Cexp`
+Using the Arduino IDE, hd44780_I2cexp examples can be found here:<br>
+[[File]->Examples->hd44780->ioClass->hd44780_I2Cexp](https://github.com/duinoWitchery/hd44780/tree/master/examples/ioClass/hd44780_I2Cexp)
 
 
 ## Diagnostics
