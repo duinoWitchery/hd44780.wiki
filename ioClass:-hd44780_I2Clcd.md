@@ -6,7 +6,7 @@ a native I2C interface provided by such chips as:
 - PCF2119x
 - PCF2116.
 
-This i/o class is NOT for use on devices that use a simple I2C i/o expander
+This i/o class is NOT for use on devices that use a backpack with a simple I2C i/o expander
 chip such as a PCF8574 or MCP23008
 
 **NOTE:**
