@@ -18,12 +18,12 @@ Using the Arduino IDE, hd44780_I2cexp examples can be found here:<br>
 
 ## Diagnostics
 The hd44780_I2Cexp i/o class includes a diagnostic sketch **I2CexpDiag** which will test the i2c signals and internal RAM of the LCD module to verify that the the library is properly communicating with the LCD module.
-It is highly recommended to run this sketch to verify that the library is properly talking to your backpack and LCD module.
+**It is highly recommended to run this diagnostic sketch to verify that the library is properly talking to your backpack and LCD module.**
 Read the instructions in the sketch for how to run it and what to expect on the serial monitor.
 
 ## Conversion from Other libraries
 If the sketch code was previously using another library then all that is necessary is to change the header file includes and the lcd object constructor. <br>No other code changes should be necessary.<br>
-For example, to switch from LiquidCrystal_I2C to hd44780_I2Cexp, change this:
+### To switch from LiquidCrystal_I2C to hd44780_I2Cexp, change this:
 ```
 #include <LiquidCrystal_I2C.h>
 LiquidCrystal_I2C lcd(0x27,16,2);  // set the LCD address to 0x27 for a 16 chars and 2 line display
@@ -42,9 +42,28 @@ To use that, you would use:
 #include <Wire.h>
 #include <hd44780.h>                       // main hd44780 header
 #include <hd44780ioClass/hd44780_I2Cexp.h> // i2c expander i/o class header
-hd44780_I2Cexp lcd; // declare lcd object: auto locate & auto config expander chip
+hd44780_I2Cexp lcd; // declare lcd object: auto locate i2c address & auto config expander chip pin mapping
 ```
 and change any call to init() to begin(cols, rows)
+
+
+### To switch from LiquidCrystal to hd44780_I2Cexp, change this:
+```
+#include <LiquidCrystal.h>
+
+// initialize the library by associating any needed LCD interface pin
+// with the arduino pin number it is connected to
+const int rs = 12, en = 11, d4 = 5, d5 = 4, d6 = 3, d7 = 2;
+LiquidCrystal lcd(rs, en, d4, d5, d6, d7);
+```
+to this:
+```
+#include <Wire.h>
+#include <hd44780.h>                       // main hd44780 header
+#include <hd44780ioClass/hd44780_I2Cexp.h> // i2c expander i/o class header
+hd44780_I2Cexp lcd; // declare lcd object: auto locate & auto config expander chip
+```
+*********** 
 
 ### Note
 A relatively small number of vendors have created PCF8574 based backpacks that have a backlight circuit design (they use FETs or incorrectly hooked up their transistor) which does not allow the backlight active level control to be automatically correctly determined by the library. In these cases the lcd backlight will operate backwards.
