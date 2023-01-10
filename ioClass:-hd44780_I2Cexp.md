@@ -18,8 +18,10 @@ Using the Arduino IDE, hd44780_I2cexp examples can be found here:<br>
 
 ## Diagnostics
 The hd44780_I2Cexp i/o class includes a diagnostic sketch **I2CexpDiag** which will test the i2c signals and internal RAM of the LCD module to verify that the the library is properly communicating with the LCD module.
-**It is highly recommended to run this diagnostic sketch to verify that the library is properly talking to your backpack and LCD module.**
+**It is highly recommended to run this diagnostic sketch first to verify that the library is properly talking to your backpack and LCD module.**
 Read the instructions in the sketch for how to run it and what to expect on the serial monitor.
+Using the Arduino IDE, **I2cexpDiag** can be found here:<br>
+[File]->Examples->hd44780->ioClass->hd44780_I2Cexp->I2CexpDiag
 
 ## Conversion from Other libraries
 If the sketch code was previously using another library then all that is necessary is to change the header file includes and the lcd object constructor. <br>No other code changes should be necessary.<br>
