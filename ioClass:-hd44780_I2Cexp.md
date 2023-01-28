@@ -50,6 +50,7 @@ and change any call to init() to begin(cols, rows)
 
 ### To switch from F. Malpartida's (AKA fm) newLiquidCrystal LiquidCrystal_I2C to hd44780_I2Cexp, change this:
 ```
+#include <Wire.h> // note: this include may or may not be in the sketch
 #include <LCD.h>  // note: this include may or may not be in the sketch
 #include <LiquidCrystal_I2C.h>
 LiquidCrystal_I2C lcd(0x27, 2, 1, 0, 4, 5, 6, 7, 3, POSITIVE);
