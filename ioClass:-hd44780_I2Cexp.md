@@ -48,6 +48,21 @@ hd44780_I2Cexp lcd; // declare lcd object: auto locate i2c address & auto config
 ```
 and change any call to init() to begin(cols, rows)
 
+### To switch from F. Malpartida's (AKA fm) newLiquidCrystal LiquidCrystal_I2C to hd44780_I2Cexp, change this:
+```
+#include <LCD.h>  // note: this include may or may not be in the sketch
+#include <LiquidCrystal_I2C.h>
+LiquidCrystal_I2C lcd(0x27, 2, 1, 0, 4, 5, 6, 7, 3, POSITIVE);
+```
+
+to this:
+```
+#include <Wire.h>
+#include <hd44780.h>                       // main hd44780 header
+#include <hd44780ioClass/hd44780_I2Cexp.h> // i2c expander i/o class header
+hd44780_I2Cexp lcd; // declare lcd object: auto locate i2c address & auto config expander chip pin mapping
+```
+
 
 ### To switch from LiquidCrystal to hd44780_I2Cexp, change this:
 ```
