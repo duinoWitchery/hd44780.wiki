@@ -6,6 +6,7 @@ With other i2c LCD libraries you must specify the I2C address. Most libraries, i
 A few libraries, like fm's [NewLiquidCrystal](https://github.com/fmalpartida/New-LiquidCrystal#readme) library allow the sketch to configure the PCF8574 pin mappings and backlight control.
 If the pin mappings are not specified correctly, it will not work.
 <br>The hd44780 library can auto detect everything, the i2c address, the pin mappings, and the backlight control.
+<br>The hd44780 library does allow specifying the i2c address in the constructor should auto i2c address location not be desired.
 ## Initialization
 For nearly all the PCF8574 based backpacks and the [AdaFruit #292 backkpack](https://www.adafruit.com/product/292) in i2c mode, the library should be able to auto self configure and "just work".
 
@@ -48,6 +49,11 @@ hd44780_I2Cexp lcd; // declare lcd object: auto locate i2c address & auto config
 ```
 and change any call to init() to begin(cols, rows)
 
+If you want/need to use a specific i2c address you can configure the i2c address in the constructor:
+```
+hd44780_I2Cexp lcd(0x27); // declare lcd object: 0x27 i2c address & auto config expander chip pin mapping
+```
+
 ### To switch from F. Malpartida's (AKA fm) newLiquidCrystal LiquidCrystal_I2C to hd44780_I2Cexp, change this:
 ```
 #include <Wire.h> // note: this include may or may not be in the sketch
@@ -62,6 +68,10 @@ to this:
 #include <hd44780.h>                       // main hd44780 header
 #include <hd44780ioClass/hd44780_I2Cexp.h> // i2c expander i/o class header
 hd44780_I2Cexp lcd; // declare lcd object: auto locate i2c address & auto config expander chip pin mapping
+```
+If you want/need to use a specific i2c address you can configure the i2c address in the constructor:
+```
+hd44780_I2Cexp lcd(0x27); // declare lcd object: 0x27 i2c address & auto config expander chip pin mapping
 ```
 
 
