@@ -36,7 +36,8 @@ Using the Arduino IDE, hd44780_HC1627_I2C examples can be found here:<br>
 ## Conversion from Other libraries
 If the sketch code was previously using another library then all that is necessary is to change the header file includes and the lcd object constructor. <br>No other code changes should be necessary.<br>
 
-### To switch from LiquidCrystal to hd44780_HC1627_I2C, change this:
+### To switch from LiquidCrystal to hd44780_HC1627_I2C,
+change this:
 ```
 #include <LiquidCrystal.h>
 
