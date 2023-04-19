@@ -7,7 +7,7 @@ The HC1627 device in i2c mode uses two i2c address:
 - one address higher for RS set
 
 The communication interface is very simple:<br>
-8 bit data is sent using the base address command/status use the base address +1
+8 bit data is sent using the base address; command/status use the base address +1<br>
 The configurable base address can be: 0x38, 0x3A, 0x3C, 0x3E
 
 The I2C interface can only control the LCD and does not have the capability
