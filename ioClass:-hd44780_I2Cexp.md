@@ -26,7 +26,8 @@ Using the Arduino IDE, **I2cexpDiag** can be found here:<br>
 
 ## Conversion from Other libraries
 If the sketch code was previously using another library then all that is necessary is to change the header file includes and the lcd object constructor. <br>No other code changes should be necessary.<br>
-### To switch from LiquidCrystal_I2C to hd44780_I2Cexp, change this:
+### To switch from LiquidCrystal_I2C to hd44780_I2Cexp
+change this:
 ```
 #include <LiquidCrystal_I2C.h>
 LiquidCrystal_I2C lcd(0x27,16,2);  // set the LCD address to 0x27 for a 16 chars and 2 line display
@@ -54,7 +55,8 @@ If you want/need to use a specific i2c address you can configure the i2c address
 hd44780_I2Cexp lcd(0x27); // declare lcd object: 0x27 i2c address & auto config expander chip pin mapping
 ```
 
-### To switch from F. Malpartida's (AKA fm) newLiquidCrystal LiquidCrystal_I2C to hd44780_I2Cexp, change this:
+### To switch from F. Malpartida's (AKA fm) newLiquidCrystal LiquidCrystal_I2C to hd44780_I2Cexp
+change this:
 ```
 #include <Wire.h> // note: this include may or may not be in the sketch
 #include <LCD.h>  // note: this include may or may not be in the sketch
@@ -75,7 +77,8 @@ hd44780_I2Cexp lcd(0x27); // declare lcd object: 0x27 i2c address & auto config 
 ```
 
 
-### To switch from LiquidCrystal to hd44780_I2Cexp, change this:
+### To switch from LiquidCrystal to hd44780_I2Cexp
+change this:
 ```
 #include <LiquidCrystal.h>
 
