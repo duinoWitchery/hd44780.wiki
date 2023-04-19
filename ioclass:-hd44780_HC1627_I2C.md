@@ -2,23 +2,13 @@
 The hd44780_HC1627_I2C ioClass is used to control Tsingtek Display Co HC1627 LCD devices in i2c mode which have a native I2C interface.
 <br>This i/o class is NOT for use on devices that use a backpack with a simple I2C i/o expander chip such as a PCF8574 or MCP23008
 ## Overview
-The HC1627 device uses two i2c address:
+The HC1627 device in i2c mode uses two i2c address:
 - base address for RS clear
 - one address higher for RS set
 
 The communication interface is very simple:<br>
 8 bit data is sent using the base address command/status use the base address +1
-
-Here are examples of such a device: 
-- HC1627-B-LWH-I2C-30
-- HC1627_I2C-SYH-I2C-30
-
-This device has 2 address pins to configure the base address.
-
-The configurable base address can be:
-0x38, 0x3A, 0x3C, 0x3E
-
-It overlaps with the addresses for the PCF8574A and PCF2116/PCF2119xr
+The configurable base address can be: 0x38, 0x3A, 0x3C, 0x3E
 
 The I2C interface can only control the LCD and does not have the capability
 to control the backlight so the backlight will always remain on.
@@ -60,3 +50,24 @@ hd44780_HC1627_I2C lcd; // declare lcd object: auto locate i2c address
 ## Technical Information
 HC1627 datasheet:<br>
 https://dvtecnologia.com.br/imagens/HC1627-SYH-I2C-30_Eng%2CA.pdf
+
+Here are examples of such a device: 
+- HC1627-B-LWH-I2C-30
+- HC1627_I2C-SYH-I2C-30
+The HC1627 device in i2c mode uses two i2c address:
+- base address for RS clear
+- one address higher for RS set
+
+The communication interface is very simple:<br>
+8 bit data is sent using the base address command/status use the base address +1
+The configurable base address can be: 0x38, 0x3A, 0x3C, 0x3E
+
+The I2C interface can only control the LCD and does not have the capability
+to control the backlight so the backlight will always remain on.
+
+This device has 2 address pins to configure the base address.
+
+The configurable base address can be:
+0x38, 0x3A, 0x3C, 0x3E
+
+It overlaps with the addresses for the PCF8574A and PCF2116/PCF2119xr
