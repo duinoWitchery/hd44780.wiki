@@ -5,7 +5,7 @@ The HC1627 device uses two i2c address:
 - base address for RS clear
 - one address higher for RS set
 
-The communication interface is very simple:
+The communication interface is very simple:<br>
 8 bit data is sent using the base address command/status use the base address +1
 
 Here are examples of such a device: 
