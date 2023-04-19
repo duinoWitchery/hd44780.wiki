@@ -14,7 +14,7 @@ All the examples for each i/o class are readily accessible from the Arduino IDE 
 
 ## hd44780 i/o classes
 
-* `hd44780_HC1627_I2C` control LCD with native i2c interface (Tsingtek Display HC1627)
+* [hd44780_HC1627_I2C](https://github.com/duinoWitchery/hd44780/wiki/ioClass:-hd44780_HC1627_I2C) control LCD with native i2c interface (Tsingtek Display HC1627)
 
 * [hd44780_I2Cexp](https://github.com/duinoWitchery/hd44780/wiki/ioClass:-hd44780_I2Cexp) control LCD using i2c i/o exapander backpack (PCF8574 or MCP23008)
 
