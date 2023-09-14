@@ -42,7 +42,12 @@ hd44780_I2Cexp lcd(0x27,16,2); // declare lcd object at address 0x27 (use i2c ad
 ### To switch from LiquidCrystal_I2C to hd44780_I2Cexp with automatic i2c address discovery
 The hd44780_I2Cexp i/o class also supports auto location and auto configuration using LiquidCrystal API
 compatible begin() <br>
-To use that, you would use:
+change this:
+```
+#include <LiquidCrystal_I2C.h>
+LiquidCrystal_I2C lcd(0x27,16,2);  // set the LCD address to 0x27 for a 16 chars and 2 line display
+```
+To this:
 ```
 #include <Wire.h>
 #include <hd44780.h>                       // main hd44780 header
