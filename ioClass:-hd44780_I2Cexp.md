@@ -10,19 +10,21 @@ If the pin mappings are not specified correctly, it will not work.
 ## Initialization
 For nearly all the PCF8574 based backpacks and the [AdaFruit #292 backkpack](https://www.adafruit.com/product/292) in i2c mode, the library should be able to auto self configure and "just work".
 
-See the included **[HelloWorld](https://github.com/duinoWitchery/hd44780/blob/master/examples/ioClass/hd44780_I2Cexp/HelloWorld/HelloWorld.ino)** sketch for a minimal example of how to declare the lcd constructor and initialize the LCD.
-
-## Examples
-Using the Arduino IDE, hd44780_I2cexp examples can be found here:<br>
-[[File]->Examples->hd44780->ioClass->hd44780_I2Cexp](https://github.com/duinoWitchery/hd44780/tree/master/examples/ioClass/hd44780_I2Cexp)
-
-
 ## Diagnostics
-The hd44780_I2Cexp i/o class includes a diagnostic sketch **I2CexpDiag** which will test the i2c signals and internal RAM of the LCD module to verify that the the library is properly communicating with the LCD module.
-**It is highly recommended to run this diagnostic sketch first to verify that the library is properly talking to your backpack and LCD module.**
+The hd44780_I2Cexp i/o class includes a diagnostic sketch **I2CexpDiag** which will test the i2c signals and internal RAM of the LCD module to verify that the the library is properly communicating with the LCD module.<br>
+**It is highly recommended to run this diagnostic sketch first to verify that the library is properly talking to your backpack and LCD module.**<br>
 Read the instructions in the sketch for how to run it and what to expect on the serial monitor.
 Using the Arduino IDE, **I2cexpDiag** can be found here:<br>
-[File]->Examples->hd44780->ioClass->hd44780_I2Cexp->I2CexpDiag
+`[File]->Examples->hd44780->ioClass->hd44780_I2Cexp->I2CexpDiag`
+
+## Examples
+Using the Arduino IDE GUI, hd44780_I2cexp examples can be found here:<br>
+`[File]->Examples->hd44780->ioClass->hd44780_I2Cexp`
+
+Using the IDE GUI to bring up the included **[HelloWorld](https://github.com/duinoWitchery/hd44780/blob/master/examples/ioClass/hd44780_I2Cexp/HelloWorld/HelloWorld.ino)** sketch for a minimal example of how to declare the lcd constructor and initialize the LCD you would click on
+`[File]->Examples->hd44780->ioClass->hd44780_I2Cexp->HelloWorld`
+
+
 
 ## Conversion from Other libraries
 If the sketch code was previously using another library then all that is necessary is to change the header file includes and the lcd object constructor. <br>No other code changes should be necessary.<br>
