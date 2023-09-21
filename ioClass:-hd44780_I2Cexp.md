@@ -21,7 +21,7 @@ Using the Arduino IDE, **I2cexpDiag** can be found here:<br>
 Using the Arduino IDE GUI, hd44780_I2cexp examples can be found here:<br>
 `[File]->Examples->hd44780->ioClass->hd44780_I2Cexp`
 
-Using the IDE GUI to bring up the included **[HelloWorld](https://github.com/duinoWitchery/hd44780/blob/master/examples/ioClass/hd44780_I2Cexp/HelloWorld/HelloWorld.ino)** sketch for a minimal example of how to declare the lcd constructor and initialize the LCD you would click on
+Using the IDE GUI to bring up the included **[HelloWorld](https://github.com/duinoWitchery/hd44780/blob/master/examples/ioClass/hd44780_I2Cexp/HelloWorld/HelloWorld.ino)** sketch for a minimal example of how to declare the lcd constructor and initialize the LCD you would click on<br>
 `[File]->Examples->hd44780->ioClass->hd44780_I2Cexp->HelloWorld`
 
 
