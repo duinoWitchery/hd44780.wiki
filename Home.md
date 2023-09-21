@@ -43,8 +43,9 @@ It also includes clickable links for additional information including about the 
 The Documentation sketch is a good place to start to get an understanding of the hd44780 library and its example structure since the hd44780 library is a bit different than other Arduino libraries, particularly with respect to the examples. 
 
 * `hd44780examples`<br>
+**Ignore these sketches if looking for examples of how to use the library.** <br>
 **The sketches under hd44780examples are not hd44780 library example sketches that demonstrate how to use the library.** <br>
-Ignore these sketches if looking for examples of how to use the library. These sketches should not be looked at as examples for how to use the library. They are special purpose sketches that are used as include files by i/o class special purpose wrapper examples.
+These sketches should not be looked at as examples for how to use the library. They are special purpose sketches that are used as include files by i/o class special purpose wrapper examples.
 The special purpose sketches allow using a "wrapper sketch" to define the lcd object
 and lcd geometry which then includes the hd44780 example sketch as an
 alternative to having to edit the actual sketch.
