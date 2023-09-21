@@ -22,7 +22,7 @@ setBacklight(), backlight() and noBacklight() can all be used with no worries ov
 
 ## Examples
 Using the Arduino IDE, hd44780_pinIO examples can be found here:<br>
-`[File]->Examples->hd44780->ioClass->hd44780_pinIO]`
+`[File]->Examples->hd44780->ioClass->hd44780_pinIO`
 
 Using the IDE GUI to bring up the included **HelloWorld** sketch for a minimal example of how to declare the lcd constructor and initialize the LCD you would click on<br>
 `[File]->Examples->hd44780->ioClass->hd44780_pinIO->HelloWorld`
