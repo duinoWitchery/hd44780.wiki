@@ -32,7 +32,14 @@ All the examples for each i/o class are readily accessible from the Arduino IDE 
 ## Examples
 **Because the hd44780 library package is more than a simple library, the examples are not all together in a single location.** <br>
 **The examples are separated and grouped in to areas as follows:**
-<br>**NOTE**: All the example sketches that demonstrate how to use the library are under ioClass
+
+***
+
+<br>**NOTE**: **All the example sketches that demonstrate how to use the library are under `ioClass`**
+
+
+***
+
 
 * `Documentation` <br>
 **Start here for information about the library and its examples.** <br>
@@ -42,21 +49,13 @@ The Documentation sketch has lots of information about the library and its examp
 It also includes clickable links for additional information including about the hd44780 library, hd44780 h/w, hd44780 lcd tools, and various Arduino references.
 The Documentation sketch is a good place to start to get an understanding of the hd44780 library and its example structure since the hd44780 library is a bit different than other Arduino libraries, particularly with respect to the examples. 
 
-* `hd44780examples`<br>
-**Ignore these sketches if looking for examples of how to use the library.** <br>
-**The sketches under hd44780examples are not hd44780 library example sketches that demonstrate how to use the library.** <br>
-These sketches should not be looked at as examples for how to use the library. They are special purpose sketches that are used as include files by i/o class special purpose wrapper examples.
-The special purpose sketches allow using a "wrapper sketch" to define the lcd object
-and lcd geometry which then includes the hd44780 example sketch as an
-alternative to having to edit the actual sketch.
-While these special purpose sketches can be modified to work standalone with any LiquidCrystal API compatible library, their primary purpose, as shipped in the hd44780 library package, is to act as an include file for the i/o class wrapper sketches and are not intended to be used directly.  
-**See the ioClass specific subdirectories for the examples for each ioClass**
 
-* `ioClass`<br>
-Contains subdirectories for each included hd44780 i/o class containing sketches
-that are specific to the i/o class. They also contain a directory called *hd44780examples* which contains wrapper sketches for the special purpose sketches mentioned above.  
+* `ioClass` (**This is where the examples of how to use the library are located**)<br>
+There is an ioClass for each supported H/W interface.
 The examples for each i/o class are grouped together in a directory by the name of the i/o class.  
-In the Arduino IDE they can be found here: `[File]->Examples->hd44780->ioClass`  
+Each ioClass also contain a directory called *hd44780examples* which contains wrapper sketches for special purpose test sketches.<br>
+**The *hd44780examples* ARE NOT EXAMPLES of how to use the library.**<br><br>
+In the Arduino IDE GUI, the ioClass examples can be found here: `[File]->Examples->hd44780->ioClass`  
 For example, the examples for the hd44780_I2Cexp i/o class can be found here:    
 `[File]->Examples->hd44780->ioClass->hd44780_I2Cexp` <br>
 The HelloWorld example for the hd44780_I2Cexp i/o class will be found here:
@@ -68,6 +67,16 @@ The HelloWorld example for the hd44780_pinIO i/o class will be found here:
 Contains subdirectories for other (non hd44780) libraries that contain wrapper sketches for various hd44780examples sketches.
 This is intended to allow easy benchmarking of other libraries for comparison purposes.
 These examples should not be looked at as examples of how to use the hd44780 library or the support non hd44780 library.
+
+* `hd44780examples`<br>
+**Ignore these sketches if looking for examples of how to use the library.** <br>
+**The sketches under hd44780examples are not hd44780 library example sketches that demonstrate how to use the library.** <br>
+These sketches should not be looked at as examples for how to use the library. They are special purpose sketches that are used as include files by i/o class special purpose wrapper examples.
+The special purpose sketches allow using a "wrapper sketch" to define the lcd object
+and lcd geometry which then includes the hd44780 example sketch as an
+alternative to having to edit the actual sketch.
+While these special purpose sketches can be modified to work standalone with any LiquidCrystal API compatible library, their primary purpose, as shipped in the hd44780 library package, is to act as an include file for the i/o class wrapper sketches and are not intended to be used directly.  
+**See the ioClass specific subdirectories for the examples for each ioClass**
 
 
 hd44780 also includes sketches that are for special purposes including special purpose sketches for other LCD libraries.  
