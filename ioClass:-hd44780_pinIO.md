@@ -1,7 +1,7 @@
 # hd44780_pinIO
 The hd44780_I2Cexp ioClass is used to control LCDs using direct Arduino Pin connections
 
-It is API compatible with the IDE bundled LiquidCrystal library.
+It is API compatible with the IDE bundled [LiquidCrystal library](https://www.arduino.cc/reference/en/libraries/liquidcrystal).
 
 ## Initialization
 The hd44780_pinIO i/o class cannot auto self configure. Therefore the sketch must initialize the library using a constructor to tell the library how the LCD is wired to the Arduino. (which Arduino pins are used)
